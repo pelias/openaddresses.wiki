@@ -3,7 +3,8 @@
 - no deduper, no admin lookup: 115k/sec, 1m42s total
 - deduper, no admin lookup: 20-8k/sec, 8m59s total
 - deduper, quattroshapes admin lookup: 18-8k/sec, 10m15s total
-- deduper, async WOF admin lookup: [not run today, was around 20k/sec yesterday]
+- deduper, async WOF admin lookup: [not run yet]
+- no deduper, async WOF admin lookup: was around 20k/sec yesterday
 - no deduper, no admin lookup, 5 shards: 95-75k/sec 2m10s total
 
 ## notes
