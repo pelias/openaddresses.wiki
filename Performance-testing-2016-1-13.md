@@ -9,6 +9,8 @@
 
 ## notes
 
+- Tests were run using the San Diego County CSV, which has 1154493 records
+- The address deduplicator removes about 302k records
 - ES index was recreated and ES was restarted before each test
 - address deduper was restarted between tests
 - quattroshapes admin lookup takes time to spin up which is counted in the test, whereas WOF admin lookup is spun up separately
